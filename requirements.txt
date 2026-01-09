@@ -1,0 +1,21 @@
+# Core dependencies
+SpeechRecognition>=3.8.1
+sounddevice>=0.4.5
+soundfile>=0.12.1
+numpy>=1.24.0
+
+# Google Text-to-Speech
+google-cloud-texttospeech>=2.14.0
+
+# Groq API
+groq>=0.4.0
+
+# Machine Learning (optional - for intent classifier)
+joblib>=1.2.0
+scikit-learn>=1.2.0
+
+# Audio processing (optional - alternative to sounddevice)
+# PyAudio>=0.2.11
+
+# Utilities (optional)
+python-dotenv>=1.0.0
